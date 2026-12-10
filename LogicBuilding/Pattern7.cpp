@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-void print(int n){
+void print7(int n){
 
     for(int i=0;i<=n;i++)
     {
@@ -29,5 +29,5 @@ void print(int n){
 
 int main(){
 
-    print(4);
+    print7(4);
 }
