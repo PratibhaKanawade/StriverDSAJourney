@@ -20,5 +20,5 @@ int main(){
     }
 }
 
-//Time Complexity = O(n²)
+//Time Complexity = O(1)
 //Space Complexity = O(1)
