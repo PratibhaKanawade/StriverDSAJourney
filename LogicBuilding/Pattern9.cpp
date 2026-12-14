@@ -59,3 +59,6 @@ int main(){
     
     print8(5);
 }
+
+//Time Complexity = O(n²)
+//Space Complexity = O(1)
