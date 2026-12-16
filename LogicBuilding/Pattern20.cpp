@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-void print21(int n){
+void print20(int n){
 
     for(int i=0;i<n;i++)
     {
@@ -46,7 +46,7 @@ void print21(int n){
 
     int main(){
 
-        print21(5);
+        print20(5);
     }
 
     //Time Complexity = O(n²)
