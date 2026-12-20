@@ -16,6 +16,7 @@ void print(int n){
 
 }
 
+
 int main(){
 
 int n;
