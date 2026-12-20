@@ -20,3 +20,6 @@ int main(){
 
     print5(5);
 }
+
+//Time Complexity = O(n²)
+//Space Complexity = O(1)

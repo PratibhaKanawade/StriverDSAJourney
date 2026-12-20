@@ -19,3 +19,7 @@ void print6(int n){
 
         print6(5);
     }
+
+
+    //Time Complexity = O(n²)
+    //Space Complexity = O(1)

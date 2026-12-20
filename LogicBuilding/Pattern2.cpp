@@ -3,7 +3,7 @@ using namespace std;
 
 void print2(int n){
 
-    for(int i=0;i<5;i++)
+    for(int i=0;i<n;i++)
     {
         for(int j=0;j<=i;j++)
         {
@@ -18,3 +18,6 @@ int main(){
 print2(5);
 
 }
+
+//Time Complexity = O(n²)
+//Space Complexity = O(1)
